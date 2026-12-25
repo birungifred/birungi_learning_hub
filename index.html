@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#123b70">
+  <meta name="description" content="BIRUNGI LEARNING HUB — learning materials from Nursery to A Level.">
+  <title>BIRUNGI LEARNING HUB</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">BLH</span><span>BIRUNGI <b>LEARNING HUB</b><small>Learn • Practise • Succeed</small></span></a>
+<nav><a href="#library">Library</a><a href="#about">About</a><button id="loginOpen" class="btn btn-outline">Admin sign in</button></nav></header>
+<main>
+<section class="hero"><div class="hero-copy"><span class="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</span><h1>Knowledge for every <em>stage.</em></h1><p>Explore learning materials from Nursery, Primary and O Level to A Level — all in one place.</p><a class="btn" href="#library">Explore materials <span>→</span></a></div><div class="hero-art" aria-hidden="true"><div class="book book-one">A+</div><div class="book book-two">123</div><div class="book book-three">ABC</div><div class="orbit">✦</div></div></section>
+<section class="stats"><div><strong>Nursery</strong><span>Early learning</span></div><div><strong>Primary</strong><span>P1 – P7</span></div><div><strong>O Level</strong><span>S1 – S4</span></div><div><strong>A Level</strong><span>S5 – S6</span></div></section>
+<section id="library" class="section"><div class="section-heading"><div><span class="eyebrow">STUDY ANYTIME</span><h2>Learning library</h2><p>Find notes, worksheets, past papers and other study resources.</p></div><span id="materialCount" class="count">Loading materials…</span></div>
+<div class="filters"><input id="searchInput" type="search" placeholder="Search by title, subject or keyword…"><select id="levelFilter"><option value="">All levels</option><option>Nursery</option><option>Primary</option><option>O Level</option><option>A Level</option></select><select id="typeFilter"><option value="">All resource types</option><option>Notes</option><option>Worksheet</option><option>Past paper</option><option>Revision guide</option><option>Other</option></select></div>
+<div id="materials" class="materials"><div class="empty">Connecting to the learning library…</div></div>
+</section>
+<section id="about" class="about"><div><span class="eyebrow">ABOUT THE HUB</span><h2>Learning resources within reach.</h2></div><p>BIRUNGI LEARNING HUB is a digital learning space designed to make educational materials easier to discover and access, from early childhood learning to advanced secondary education.</p></section>
+</main>
+<footer><span>© <span id="year"></span> BIRUNGI LEARNING HUB</span><span>Keep learning. Keep growing.</span></footer>
+<div id="loginModal" class="modal hidden"><div class="modal-card"><button class="close" id="loginClose">×</button><span class="eyebrow">ADMIN AREA</span><h2>Sign in</h2><p>Only the authorised administrator can upload or manage learning materials.</p><form id="loginForm"><label>Email<input id="email" type="email" required autocomplete="username"></label><label>Password<input id="password" type="password" required autocomplete="current-password"></label><button class="btn full" type="submit">Sign in</button><p id="loginMessage" class="message"></p></form></div></div>
+<section id="adminPanel" class="admin-panel hidden"><div class="admin-head"><div><span class="eyebrow">CONTENT MANAGEMENT</span><h2>Administrator dashboard</h2><p id="adminEmail"></p></div><button id="logoutBtn" class="btn btn-outline">Sign out</button></div>
+<form id="uploadForm" class="upload-form"><h3>Upload a learning resource</h3><div class="form-grid"><label>Resource title<input id="resourceTitle" required maxlength="120" placeholder="e.g. Introduction to fractions"></label><label>Level<select id="resourceLevel" required><option value="">Choose level</option><option>Nursery</option><option>Primary</option><option>O Level</option><option>A Level</option></select></label><label>Class / year<input id="resourceClass" placeholder="e.g. P5, S2, S6"></label><label>Subject<input id="resourceSubject" required placeholder="e.g. Mathematics"></label><label>Resource type<select id="resourceType"><option>Notes</option><option>Worksheet</option><option>Past paper</option><option>Revision guide</option><option>Other</option></select></label><label>Description<input id="resourceDescription" maxlength="250" placeholder="Brief description (optional)"></label><label class="file-label">Choose file (PDF, DOC, PPT, image)<input id="resourceFile" type="file" required accept=".pdf,.doc,.docx,.ppt,.pptx,.jpg,.jpeg,.png"></label></div><button class="btn" type="submit">Upload resource</button><p id="uploadMessage" class="message"></p></form><div class="admin-list"><h3>Manage uploaded materials</h3><div id="adminMaterials"></div></div></section>
+<script type="module" src="app.js"></script>
+</body></html>
